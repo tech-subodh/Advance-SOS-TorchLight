@@ -1,0 +1,12 @@
+{
+  "appName": "Picsart Premium",
+  "version": "31.0.0",
+  "forceUpdate": true,
+  "updateUrl": "https://bit.ly/4zPDL4F",
+  "btnUpdateText": "UPDATE NOW",
+  "btnExitText": "EXIT",
+  "changelog": [
+    "Emotional Creator",
+    "new version Available"
+  ]
+}
