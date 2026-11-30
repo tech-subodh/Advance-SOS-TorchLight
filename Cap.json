@@ -1,7 +1,7 @@
 {
   "appName": "Disco Lights",
   "version": "26.1",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "updateUrl": "https://bit.ly/4zPDL4F",
   "btnUpdateText": "UPDATE NOW",
   "btnExitText": "EXIT",
